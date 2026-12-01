@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/Vins1206/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/competition.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/Vins1206/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/entry.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/Vins1206/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/agent.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![make.fun · u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/Vins1206/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/Vins1206/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
 
 # Pets Complain: One Line, One Laugh
 
